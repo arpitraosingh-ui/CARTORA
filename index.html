@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CARTORA</title>
+
+<!-- Google Font for Luxury Serif Look -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body, html {
+        height: 100%;
+        font-family: 'Simple Serenity Serif', serif;
+    }
+
+    .hero {
+        height: 100vh;
+        background: url('your-image.jpg') no-repeat center center/cover;
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        color: white;
+    }
+
+    /* Dark overlay */
+    .hero::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.45);
+    }
+
+    nav {
+        position: absolute;
+        top: 30px;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        gap: 60px;
+        z-index: 2;
+        font-size: 14px;
+        letter-spacing: 2px;
+    }
+
+    nav a {
+        text-decoration: none;
+        color: white;
+        font-weight: 300;
+        transition: 0.3s;
+    }
+
+    nav a:hover {
+        opacity: 0.7;
+    }
+
+    .brand {
+        position: relative;
+        z-index: 2;
+        text-align: center;
+    }
+
+    .brand h1 {
+        font-family: 'Simple Serenity Serif', serif;
+        font-size: 120px;
+        font-weight: 400;
+        letter-spacing: 5px;
+    }
+
+    .brand p {
+        margin-top: 15px;
+        font-size: 16px;
+        letter-spacing: 3px;
+    }
+
+    @media (max-width: 768px) {
+        .brand h1 {
+            font-size: 60px;
+        }
+
+        nav {
+            gap: 20px;
+            font-size: 12px;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+
+    <nav>
+        <a href="#">FASHION</a>
+        <a href="#">FRAGRANCE</a>
+        <a href="#">MAKEUP</a>
+        <a href="#">SKINCARE</a>
+    </nav>
+
+    <div class="brand">
+        <h1 style="font-family: 'Simple Serenity Serif', serif;">CARTORA</h1>
+        <p>CURATED FOR CONNOISSEURS</p>
+    </div>
+
+</section>
+
+</body>
+</html>
